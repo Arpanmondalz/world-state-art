@@ -1,10 +1,10 @@
 {
   "p_season": 0.9964,
-  "p_ascension": 0.203,
-  "p_entropy": 0.1639,
-  "p_sentiment": 0.35,
-  "p_cosmic": 0.7522,
+  "p_ascension": 0.5905,
+  "p_entropy": 0.1171,
+  "p_sentiment": 0.25,
+  "p_cosmic": 0.7046,
   "p_atmosphere": 0.4346,
-  "p_humanity": 0.1438,
-  "timestamp": "2026-12-28T09:09:29.886788Z"
+  "p_humanity": 0.1439,
+  "timestamp": "2026-12-28T20:31:49.570166Z"
 }
